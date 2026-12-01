@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JEBAĆ PODYME</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050505;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+h1 {
+    font-size: clamp(35px, 8vw, 85px);
+    color: #ff2222;
+    text-shadow: 0 0 15px red, 0 0 40px darkred;
+    margin: 30px 10px;
+    animation: pulse 2s infinite alternate;
+}
+
+img {
+    width: 280px;
+    max-width: 85vw;
+    border: 3px solid red;
+    border-radius: 12px;
+    box-shadow: 0 0 30px red;
+    animation: appear 2s ease;
+}
+
+p {
+    color: #888;
+    margin: 25px;
+    letter-spacing: 3px;
+}
+
+@keyframes pulse {
+    from {
+        transform: scale(1);
+        text-shadow: 0 0 10px red;
+    }
+    to {
+        transform: scale(1.04);
+        text-shadow: 0 0 35px red;
+    }
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+</style>
+</head>
+
+<body>
+
+<h1>JEBAĆ PODYME</h1>
+
+<img src="podyme.jpg" alt="Zdjęcie">
+
+<p>STRONA OFICJALNA</p>
+
+</body>
+</html>
